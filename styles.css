@@ -238,18 +238,6 @@ body {
   pointer-events: none;
 }
 
-/* ── Animated grid bg — light for dark theme ── */
-.grid-bg {
-  background-image:
-    linear-gradient(rgba(255, 255, 255, .04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, .04) 1px, transparent 1px);
-  background-size: 56px 56px;
-  animation: grid-drift 35s linear infinite;
-}
-@keyframes grid-drift {
-  from { background-position: 0 0; }
-  to   { background-position: 56px 56px; }
-}
 
 /* ── Hero gradient blob ── */
 .hero-blob {

@@ -25,7 +25,6 @@ function HomePage({ setPage }) {
     <div ref={ref} className="page-fade">
       {/* HERO */}
       <section className="relative pt-44 lg:pt-52 pb-20 lg:pb-28 overflow-hidden">
-        <div className="absolute inset-0 grid-bg opacity-60" />
         <div className="absolute -top-32 -left-32 w-[640px] h-[640px] hero-blob opacity-70" />
         <div className="absolute -bottom-40 right-0 w-[520px] h-[520px] hero-blob opacity-40" />
 
