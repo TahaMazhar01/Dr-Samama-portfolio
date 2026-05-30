@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dr. Samama Ahmad — Orthopedic Surgeon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['Plus Jakarta Sans', 'sans-serif'],
+          sans: ['Inter', 'sans-serif'],
+        },
+        colors: {
+          navy: {
+            50:  '#f1f5fb',
+            100: '#dde7f3',
+            200: '#b8cce6',
+            300: '#88a8d2',
+            400: '#5780b8',
+            500: '#34619e',
+            600: '#244c82',
+            700: '#1c3c69',
+            800: '#142b4d',
+            900: '#0b1f3a',
+            950: '#06122a',
+          },
+          teal: {
+            50:  '#ecfeff',
+            100: '#cffafe',
+            200: '#a5f3fc',
+            300: '#67e8f9',
+            400: '#22d3ee',
+            500: '#06b6d4',
+            600: '#0891b2',
+            700: '#0e7490',
+            800: '#155e75',
+            900: '#164e63',
+          },
+        },
+        boxShadow: {
+          card: '0 1px 2px rgba(11, 31, 58, .04), 0 8px 24px -8px rgba(11, 31, 58, .12)',
+          lift: '0 4px 8px rgba(11, 31, 58, .04), 0 20px 40px -12px rgba(11, 31, 58, .18)',
+          glow: '0 12px 40px -12px rgba(6, 182, 212, .35)',
+        },
+      },
+    },
+  };
+</script>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="font-sans text-navy-900 antialiased">
+  <!-- Neon lava lamp fixed background -->
+  <div id="lava-bg" aria-hidden="true">
+    <div class="lb lb1"></div>
+    <div class="lb lb2"></div>
+    <div class="lb lb3"></div>
+    <div class="lb lb4"></div>
+    <div class="lb lb5"></div>
+    <div class="lb lb6"></div>
+  </div>
+
+  <div id="root"></div>
+
+  <!-- Three.js for navbar particles -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <script type="text/babel" data-presets="env,react" src="shared.jsx?v=7"></script>
+  <script type="text/babel" data-presets="env,react" src="pages.jsx?v=7"></script>
+  <script type="text/babel" data-presets="env,react" src="contact.jsx?v=7"></script>
+  <script type="text/babel" data-presets="env,react" src="app.jsx?v=7"></script>
+</body>
+</html>
