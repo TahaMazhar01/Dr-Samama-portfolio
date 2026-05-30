@@ -127,7 +127,7 @@ Left-side content slides in from the left; right-side panels slide in from the r
 
 ## 👨‍💻 Built By
 
-**Taha Mazhar** — Designed and developed with ❤️ using Claude AI as a coding assistant.
+**Taha Mazhar** — Designed and developed with ❤️.
 
 [![GitHub](https://img.shields.io/badge/GitHub-TahaMazhar01-181717?style=flat-square&logo=github)](https://github.com/TahaMazhar01)
 
